@@ -1,6 +1,7 @@
 # Homework 3: All about Fold (160 points)
 
-## Due by Wednesday 11/06 11:59pm
+## Submission Instructions
+To submit your code, commit and push your repository to GitHub. To see the output of the auto-grader tests, click 'Pull Requests' and select Feedback. You can see the output of the tests under the Checks tab.
 
 ## Overview
 
@@ -62,16 +63,6 @@ solution enclosed below as a comment.
 The other lines will give you a readout for each test.
 You are encouraged to try to understand the testing code,
 but you will not be graded on this.
-
-## Submission Instructions
-
-To submit your code, just follow these steps:
-1. Go to the src folder and add your homework 3 file:
-	git add Hw3.hs 
-2. Commit your changes to your git repository with comments:
-	git commit -m "Commit Message"
-3. Push your changes to your git repository:
-	git push origin master
 
 We will grade your assignment based on the latest state of your repository prior to the due date. Make sure to push your changes to your repo!.
 
