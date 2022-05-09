@@ -321,19 +321,19 @@ Next you will write functions to multiply two big integers.
 First write a function
 
 ```haskell
-mulByDigit :: Int -> BigInt -> BigInt
+mulByInt :: Int -> BigInt -> BigInt
 ```
 
-which takes an integer digit and a big integer, and returns the
+which takes an integer and a big integer, and returns the
 big integer list which is the result of multiplying the big
-integer with the digit. You should get the following behavior:
+integer with the integer. You should get the following behavior:
 
 ```haskell
-ghci> mulByDigit 9 [9,9,9,9]
+ghci> mulByInt 9 [9,9,9,9]
 [8,9,9,9,1]
 ```
 
-Now, using `mulByDigit`, fill in the implementation of
+Now, using `mulByInt`, fill in the implementation of
 
 ```haskell
 bigMul :: BigInt -> BigInt -> BigInt
