@@ -1,4 +1,4 @@
-# Homework 3: All about Fold (160 points)
+# Homework 3: All About Fold (160 points)
 
 ## Forming groups
 If you wish, this assignment may be completed by groups of two.
@@ -14,7 +14,7 @@ The overall objective of this assignment is to expose you
 to fold, *fold*, and more **fold**. And just when you think
 you've had enough, **FOLD**.
 
-Note: To do this assignment, you need to understand how fold works, but you won't have to explicitly call any flavor of fold function in the new code you write; instead, you will fill in the gaps in the provided skeleton code, which itself includes calls to foldLeft. For the problems that do not have calls to foldLeft in the skeleton code, you are not required to use any kind of fold to implement them (although it might be possible to do so)."
+Note: To do this assignment, you need to understand how fold works, but you won't have to explicitly call any flavor of fold function in the new code you write; instead, you will fill in the gaps in the provided skeleton code, which itself includes calls to foldLeft. For the problems that do not have calls to foldLeft in the skeleton code, you are not required to use any kind of fold to implement them (although it might be possible to do so).
 
 The homework is in the files:
 
