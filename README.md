@@ -20,7 +20,7 @@ The homework is in the files:
 
 1. [src/Hw3.hs](../blob/main/src/Hw3.hs) has skeleton functions with
    missing bodies that you will fill in,
-2. [tests/Test.hs](../blob/main/tests.Test.hs) has some sample tests,
+2. [tests/Test.hs](../blob/main/tests/Test.hs) has some sample tests,
    and testing code that you will use to check your
    assignments before submitting.
 
@@ -39,7 +39,7 @@ with suitable Haskell implementations.
 Most of the points will be awarded automatically, by
 **evaluating your functions against a given test suite**.
 
-[tests/Test.hs](../blob/main/tests.Test.hs) contains a very small suite
+[tests/Test.hs](../blob/main/tests/Test.hs) contains a very small suite
 of tests which gives you a flavor of these tests.
 When you run
 
