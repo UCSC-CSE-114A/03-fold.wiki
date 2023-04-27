@@ -18,9 +18,9 @@ Note: To do this assignment, you need to understand how fold works, but you won'
 
 The homework is in the files:
 
-1. [src/Hw3.hs](/src/Hw3.hs) has skeleton functions with
+1. [src/Hw3.hs](../blob/main/src/Hw3.hs) has skeleton functions with
    missing bodies that you will fill in,
-2. [tests/Test.hs](/tests/Test.hs) has some sample tests,
+2. [tests/Test.hs](../blob/main/tests.Test.hs) has some sample tests,
    and testing code that you will use to check your
    assignments before submitting.
 
@@ -36,10 +36,10 @@ with suitable Haskell implementations.
 
 ## Assignment Testing and Evaluation
 
-Most of the points, will be awarded automatically, by
+Most of the points will be awarded automatically, by
 **evaluating your functions against a given test suite**.
 
-[Tests.hs](/tests/Test.hs) contains a very small suite
+[tests/Test.hs](../blob/main/tests.Test.hs) contains a very small suite
 of tests which gives you a flavor of these tests.
 When you run
 
