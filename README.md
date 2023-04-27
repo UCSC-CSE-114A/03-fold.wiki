@@ -74,8 +74,6 @@ The other lines will give you a readout for each test.
 You are encouraged to try to understand the testing code,
 but you will not be graded on this.
 
-We will grade your assignment based on the latest state of your repository prior to the due date. Make sure to push your changes to your repo!.
-
 ## Problem 1: Warm-Up
 
 ### (a) 15 points
