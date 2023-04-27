@@ -160,7 +160,7 @@ should behave as follows:
   should be the string `s1 ++ sep ++ s2 ++ ... ++ sep ++ sn`.
 
 You should only modify the parts of the skeleton consisting
-of `error "TBD" "`. You will need to define the function `f`,
+of `error "TBD"`. You will need to define the function `f`,
 and give values for `base` and `l`.
 
 Once done, you should get the following behavior:
@@ -209,8 +209,7 @@ ghci> stringOfList (stringOfList show) [[1, 2, 3], [4, 5], [6], []]
 
 ## Problem 2: Big Numbers
 
-The Haskell type `Int` only contains values up to a certain size (for reasons
-that will become clear as we implement our own compiler). For example,
+The Haskell type `Int` only contains values up to a certain size. For example,
 
 ```haskell
 ghci> let x = 99999999999999999999999999999999999999999999999 :: Int
